@@ -2,7 +2,7 @@
 
 ## [Snapshot]
 
-[Snapshot]: https://github.com/jakala-germany/setup-gekko-cli-action/compare/1.8.0...HEAD
+[Snapshot]: https://github.com/jakala-germany/setup-gekko-cli-action/compare/1.8.1...HEAD
 
 **New**
 
@@ -11,6 +11,14 @@
 **Changed**
 
 - Upcoming changes go here
+
+## [1.8.1]
+
+[1.8.1]: https://github.com/jakala-germany/setup-gekko-cli-action/compare/1.8.0...1.8.1
+
+**Changed**
+
+- Released together with gekko 1.8.1; no functional change
 
 ## [1.8.0]
 
