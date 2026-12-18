@@ -2,7 +2,7 @@
 
 ## [Snapshot]
 
-[Snapshot]: https://github.com/jakala-germany/setup-gekko-cli-action/compare/1.9.0...HEAD
+[Snapshot]: https://github.com/jakala-germany/setup-gekko-cli-action/compare/1.10.0...HEAD
 
 **New**
 
@@ -11,6 +11,14 @@
 **Changed**
 
 - Upcoming changes go here
+
+## [1.10.0]
+
+[1.10.0]: https://github.com/jakala-germany/setup-gekko-cli-action/compare/1.9.0...1.10.0
+
+**Changed**
+
+- Released together with gekko 1.10.0; no functional change
 
 ## [1.9.0]
 
